@@ -73,4 +73,4 @@ For future employers, this project serves as a practical example of secure softw
 ---
 
 ## Full Report
-[View Secure Software Report (PDF)](docs/CS305_Project_Two_Report.pdf)
+[View Secure Software Report (PDF)](CS305_Project_Two_Report.pdf)
